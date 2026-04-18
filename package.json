@@ -1,0 +1,43 @@
+{
+  "name": "fibsso",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Official Node.js SDK for the First Iraqi Bank (FIB) Single Sign-On (SSO) Service",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "keywords": [
+    "fib",
+    "first-iraqi-bank",
+    "sso",
+    "single-sign-on",
+    "authentication",
+    "oauth",
+    "iraq",
+    "sdk"
+  ],
+  "author": "Rageofkurd",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rageofkurd/FibSSO.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rageofkurd/FibSSO/issues"
+  },
+  "homepage": "https://github.com/Rageofkurd/FibSSO#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "index.js",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node examples/basic.js"
+  },
+  "dependencies": {}
+}
